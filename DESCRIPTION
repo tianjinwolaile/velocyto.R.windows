@@ -1,0 +1,36 @@
+Package: velocyto.R.windows
+Type: Package
+Title: RNA velocity estimation in R 
+Version: 0.10
+Date: 2026-05-06
+Author: tianjingwolaile
+Maintainer: tianjinwolaile
+Description: Provides basic routines for estimation of gene-specific transcriptional derivatives and visualization of the resulting velocity patterns.
+License: GPL-3
+Depends:
+  Matrix
+Imports: Rcpp (>= 0.12.13),
+  MASS,
+  mgcv,
+  parallel,
+  pcaMethods,
+  abind,
+  cluster,
+  stats,
+  grDevices,
+  igraph,
+  methods,
+  hdf5r
+Suggests:
+  Rtsne,
+  BiocGenerics,
+  Biostrings,
+  GenomeInfoDb,
+  GenomicAlignments,
+  GenomicRanges,
+  IRanges,
+  data.table,
+  Rsamtools,
+  edgeR,
+  h5
+LinkingTo: Rcpp, RcppArmadillo

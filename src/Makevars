@@ -1,0 +1,6 @@
+# Windows 兼容版 Makevars - 移除 Boost, 修正 OpenMP
+CXX_STD = CXX11
+PKG_CXXFLAGS= $(SHLIB_OPENMP_CXXFLAGS) -DRCPP_NO_BOOST
+PKG_CFLAGS= $(SHLIB_OPENMP_CFLAGS)
+# 移除所有 Linux 库: -lboost_filesystem -lboost_system
+PKG_LIBS= $(SHLIB_OPENMP_CXXFLAGS) $(LAPACK_LIBS) $(BLAS_LIBS) $(FLIBS)
